@@ -33,6 +33,14 @@ st.markdown("""<style>
 </style>""", unsafe_allow_html=True)
 
 
+def compact(n: float) -> str:
+    """1651234 -> '1.65M', so big numbers fit in a metric tile."""
+    for size, suffix in ((1e9, "B"), (1e6, "M"), (1e3, "K")):
+        if abs(n) >= size:
+            return f"{n / size:.3g}{suffix}"
+    return f"{n:,.0f}"
+
+
 @st.cache_resource
 def store() -> Store:
     return Store()
@@ -118,7 +126,7 @@ tabs = st.tabs(["Overview", "Videos", "Content", "Timing", "Growth", "Forecast",
 with tabs[0]:
     c = st.columns(6)
     c[0].metric("Videos", f"{k['videos']:,}")
-    c[1].metric("Total views", f"{k['total_views']:,}")
+    c[1].metric("Total views", compact(k["total_views"]), help=f"{k['total_views']:,} views")
     c[2].metric("Median views", f"{k['median_views']:,.0f}")
     c[3].metric("Engagement rate", "n/a" if k["engagement_rate"] is None else f"{k['engagement_rate']:.2%}",
                 help="(likes + comments) / views")
