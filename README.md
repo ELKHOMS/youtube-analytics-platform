@@ -2,6 +2,8 @@
 
 Analytics for YouTube creators: which videos over-perform and why, which title styles, topics and formats work on *your* channel, when to publish, how fast the channel is growing, and how a planned video is likely to do. Every finding comes with the number of videos behind it and a significance test, so you can tell a real pattern from luck.
 
+**Live demo:** https://elkhoms-youtube-analytics.streamlit.app (opens on a synthetic sample channel; use your own YouTube Data API key or YouTube Studio export for real data)
+
 It works with three sources:
 
 | Source | What you get |
