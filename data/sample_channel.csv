@@ -1,0 +1,563 @@
+video_id,title,description,published_at,duration_s,views,likes,comments,category,tags
+vid0001,Interview explained simply,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-01-03T10:51:00+00:00,1181.0,1700,76,5,People & Blogs,"interview,data analysis,tutorial"
+vid0002,Python vs Excel: which one should you learn?,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-01-13T15:38:00+00:00,1062.0,1183,59,4,Education,"python,data analysis,tutorial"
+vid0003,10 Interview tricks every analyst should know,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-01-16T17:45:00+00:00,663.0,3651,173,16,People & Blogs,"interview,data analysis,tutorial"
+vid0004,Learn Statistics in 10 minutes,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-01-26T10:22:00+00:00,1082.0,821,40,4,Education,"statistics,data analysis,tutorial"
+vid0005,Interview tutorial for beginners,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-01-28T18:18:00+00:00,1673.0,2237,103,10,People & Blogs,"interview,data analysis,tutorial"
+vid0006,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-01-31T17:39:00+00:00,1226.0,1167,62,3,Education,"sql,data analysis,tutorial"
+vid0007,Power BI tutorial for beginners,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-02-04T16:45:00+00:00,501.0,1711,72,8,Science & Technology,"power bi,data analysis,tutorial"
+vid0008,Python tutorial for beginners [2023],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-02-08T13:14:00+00:00,1791.0,1414,64,6,Education,"python,data analysis,tutorial"
+vid0009,How I use Python at work [2023],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-02-11T10:10:00+00:00,1563.0,1315,59,6,Education,"python,data analysis,tutorial"
+vid0010,Complete Excel course,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-02-18T16:22:00+00:00,1307.0,653,25,2,Education,"excel,data analysis,tutorial"
+vid0011,10 Excel projects for your portfolio,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-02-21T17:47:00+00:00,1061.0,1822,78,9,Education,"excel,data analysis,tutorial"
+vid0012,Complete Python course,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-02-26T18:01:00+00:00,1543.0,1195,53,7,Education,"python,data analysis,tutorial"
+vid0013,Is SQL still worth learning? [2023],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-02-28T15:11:00+00:00,874.0,1901,71,6,Education,"sql,data analysis,tutorial"
+vid0014,7 Power BI projects for your portfolio [2023],"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-03-03T19:35:00+00:00,1012.0,1775,101,13,Science & Technology,"power bi,data analysis,tutorial"
+vid0015,Statistics explained simply,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-03-07T13:28:00+00:00,1210.0,9168,421,34,Education,"statistics,data analysis,tutorial"
+vid0016,Learn Power BI in 7 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-03-11T17:43:00+00:00,1494.0,2196,92,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0017,5 Power BI tricks every analyst should know,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-03-14T13:49:00+00:00,676.0,2113,94,6,Science & Technology,"power bi,data analysis,tutorial"
+vid0018,5 SQL mistakes beginners make,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-03-24T18:05:00+00:00,1527.0,3159,147,17,Education,"sql,data analysis,tutorial"
+vid0019,10 Excel projects for your portfolio,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-03-26T13:05:00+00:00,368.0,866,47,3,Education,"excel,data analysis,tutorial"
+vid0020,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-04-05T13:52:00+00:00,1916.0,1073,47,4,Education,"sql,data analysis,tutorial"
+vid0021,7 Python tricks every analyst should know [2023],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-04-12T16:55:00+00:00,1443.0,1549,66,7,Education,"python,data analysis,tutorial"
+vid0022,Learn SQL in 7 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-04-14T13:55:00+00:00,566.0,2994,131,9,Education,"sql,data analysis,tutorial"
+vid0023,Complete SQL course [2023],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-04-18T10:38:00+00:00,1528.0,4987,198,18,Education,"sql,data analysis,tutorial"
+vid0024,Power BI vs Excel: which one should you learn? [2023],"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-04-21T18:01:00+00:00,750.0,528,20,1,Science & Technology,"power bi,data analysis,tutorial"
+vid0025,Python tutorial for beginners,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-04-28T15:39:00+00:00,1188.0,1048,58,7,Education,"python,data analysis,tutorial"
+vid0026,How I use SQL at work,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-05-01T13:08:00+00:00,1800.0,2297,98,8,Education,"sql,data analysis,tutorial"
+vid0027,Learn SQL in 3 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-05-04T07:25:00+00:00,1282.0,4270,201,17,Education,"sql,data analysis,tutorial"
+vid0028,5 Statistics projects for your portfolio,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-05-11T13:10:00+00:00,1362.0,1822,69,9,Education,"statistics,data analysis,tutorial"
+vid0029,Is SQL still worth learning?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-05-15T18:05:00+00:00,734.0,1502,68,5,Education,"sql,data analysis,tutorial"
+vid0030,How I use SQL at work,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-05-25T15:30:00+00:00,1583.0,2793,119,5,Education,"sql,data analysis,tutorial"
+vid0031,5 Python mistakes beginners make,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-05-28T13:26:00+00:00,951.0,1431,75,6,Education,"python,data analysis,tutorial"
+vid0032,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-06-04T17:12:00+00:00,1614.0,1707,69,8,Education,"python,data analysis,tutorial"
+vid0033,Complete Excel course [2023],"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-06-06T16:38:00+00:00,508.0,3628,129,14,Education,"excel,data analysis,tutorial"
+vid0034,Build a Interview report step by step,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-06-16T17:55:00+00:00,1835.0,3053,125,13,People & Blogs,"interview,data analysis,tutorial"
+vid0035,Power BI explained simply,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-06-18T17:55:00+00:00,1606.0,3431,142,16,Science & Technology,"power bi,data analysis,tutorial"
+vid0036,SQL tutorial for beginners,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-06-25T17:12:00+00:00,1407.0,3831,177,16,Education,"sql,data analysis,tutorial"
+vid0037,10 Python mistakes beginners make,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-07-02T15:08:00+00:00,1510.0,5561,222,23,Education,"python,data analysis,tutorial"
+vid0038,Learn Power BI in 10 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-07-05T19:25:00+00:00,544.0,5468,180,32,Science & Technology,"power bi,data analysis,tutorial"
+vid0039,Is SQL still worth learning?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-07-07T13:58:00+00:00,1075.0,1149,55,4,Education,"sql,data analysis,tutorial"
+vid0040,Statistics tutorial for beginners,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-07-11T18:02:00+00:00,526.0,1650,76,7,Education,"statistics,data analysis,tutorial"
+vid0041,Complete SQL course,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-07-14T18:17:00+00:00,1383.0,15150,500,37,Education,"sql,data analysis,tutorial"
+vid0042,7 Interview tricks every analyst should know,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-07-24T17:48:00+00:00,1679.0,8360,337,47,People & Blogs,"interview,data analysis,tutorial"
+vid0043,Excel explained simply,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-07-29T10:09:00+00:00,384.0,1865,68,8,Education,"excel,data analysis,tutorial"
+vid0044,10 Excel tricks every analyst should know,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-08-01T10:22:00+00:00,503.0,1846,75,8,Education,"excel,data analysis,tutorial"
+vid0045,Learn Power BI in 3 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-08-04T16:56:00+00:00,1198.0,2615,123,10,Science & Technology,"power bi,data analysis,tutorial"
+vid0046,Python tutorial for beginners [2023],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-08-09T13:07:00+00:00,505.0,1218,54,5,Education,"python,data analysis,tutorial"
+vid0047,7 Python projects for your portfolio,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-08-12T07:17:00+00:00,1012.0,5596,219,24,Education,"python,data analysis,tutorial"
+vid0048,Is Excel still worth learning?,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-08-17T17:20:00+00:00,1216.0,1037,62,4,Education,"excel,data analysis,tutorial"
+vid0049,Statistics vs Excel: which one should you learn?,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-08-24T16:16:00+00:00,1607.0,1625,79,8,Education,"statistics,data analysis,tutorial"
+vid0050,5 Python tricks every analyst should know,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-08-31T17:10:00+00:00,1768.0,1760,93,8,Education,"python,data analysis,tutorial"
+vid0051,Learn Excel in 5 minutes,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-09-02T19:26:00+00:00,1564.0,1741,62,6,Education,"excel,data analysis,tutorial"
+vid0052,Learn SQL in 10 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-09-12T10:31:00+00:00,1011.0,7295,289,40,Education,"sql,data analysis,tutorial"
+vid0053,SQL vs Excel: which one should you learn? [2023],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-09-19T17:23:00+00:00,424.0,4998,196,17,Education,"sql,data analysis,tutorial"
+vid0054,5 SQL tricks every analyst should know,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-09-23T16:43:00+00:00,1129.0,3291,131,14,Education,"sql,data analysis,tutorial"
+vid0055,Is Excel still worth learning? [2023],"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-09-27T15:44:00+00:00,1201.0,2064,99,8,Education,"excel,data analysis,tutorial"
+vid0056,Power BI vs Excel: which one should you learn?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2023-10-02T18:23:00+00:00,891.0,1252,58,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0057,5 Python tricks every analyst should know,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-10-05T15:01:00+00:00,1015.0,19864,786,83,Education,"python,data analysis,tutorial"
+vid0058,Build a Statistics report step by step,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-10-08T18:28:00+00:00,1163.0,1047,40,5,Education,"statistics,data analysis,tutorial"
+vid0059,Is Excel still worth learning?,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-10-15T19:33:00+00:00,527.0,1391,48,3,Education,"excel,data analysis,tutorial"
+vid0060,Build a Interview report step by step,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-10-25T19:59:00+00:00,737.0,2394,98,7,People & Blogs,"interview,data analysis,tutorial"
+vid0061,Complete Statistics course,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-10-28T07:02:00+00:00,935.0,1456,69,4,Education,"statistics,data analysis,tutorial"
+vid0062,How I use Excel at work,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2023-10-30T16:02:00+00:00,724.0,2128,87,9,Education,"excel,data analysis,tutorial"
+vid0063,Is Python still worth learning?,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-11-09T18:40:00+00:00,1177.0,6562,219,23,Education,"python,data analysis,tutorial"
+vid0064,Build a Python report step by step [2023],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-11-12T13:11:00+00:00,1061.0,2700,124,9,Education,"python,data analysis,tutorial"
+vid0065,Complete SQL course,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-11-19T16:59:00+00:00,454.0,2845,125,17,Education,"sql,data analysis,tutorial"
+vid0066,Learn SQL in 3 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-11-22T16:52:00+00:00,895.0,4406,197,12,Education,"sql,data analysis,tutorial"
+vid0067,7 Statistics mistakes beginners make,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-12-02T16:19:00+00:00,1895.0,3758,153,9,Education,"statistics,data analysis,tutorial"
+vid0068,10 Python mistakes beginners make,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2023-12-09T16:15:00+00:00,1595.0,3897,189,21,Education,"python,data analysis,tutorial"
+vid0069,Is Interview still worth learning?,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2023-12-14T10:10:00+00:00,1236.0,5353,227,23,People & Blogs,"interview,data analysis,tutorial"
+vid0070,SQL explained simply [2023],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-12-24T07:03:00+00:00,743.0,1842,80,9,Education,"sql,data analysis,tutorial"
+vid0071,10 SQL tricks every analyst should know,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2023-12-26T13:03:00+00:00,1884.0,4179,187,20,Education,"sql,data analysis,tutorial"
+vid0072,7 Statistics tricks every analyst should know,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2023-12-29T13:24:00+00:00,1032.0,1917,85,10,Education,"statistics,data analysis,tutorial"
+vid0073,Complete Power BI course,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-01-03T13:14:00+00:00,1811.0,1275,60,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0074,SQL tutorial for beginners [2024],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-01-08T10:48:00+00:00,408.0,1451,74,7,Education,"sql,data analysis,tutorial"
+vid0075,Learn Interview in 5 minutes,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-01-11T10:51:00+00:00,1758.0,4032,174,11,People & Blogs,"interview,data analysis,tutorial"
+vid0076,Excel tutorial for beginners,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-01-18T13:21:00+00:00,1215.0,2463,120,12,Education,"excel,data analysis,tutorial"
+vid0077,Learn SQL in 5 minutes [2024],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-01-25T10:39:00+00:00,1491.0,9376,498,40,Education,"sql,data analysis,tutorial"
+vid0078,Learn SQL in 7 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-01-28T16:41:00+00:00,549.0,81682,4113,327,Education,"sql,data analysis,tutorial"
+vid0079,How I use Statistics at work,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-02-07T13:32:00+00:00,1485.0,948,44,1,Education,"statistics,data analysis,tutorial"
+vid0080,Complete SQL course,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-02-09T13:13:00+00:00,1326.0,1888,89,10,Education,"sql,data analysis,tutorial"
+vid0081,Power BI vs Excel: which one should you learn?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-02-14T16:59:00+00:00,1830.0,1770,74,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0082,7 Statistics tricks every analyst should know [2024],"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-02-16T19:15:00+00:00,638.0,4227,198,11,Education,"statistics,data analysis,tutorial"
+vid0083,Excel explained simply,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-02-19T16:05:00+00:00,1517.0,863,46,2,Education,"excel,data analysis,tutorial"
+vid0084,Build a Statistics report step by step [2024],"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-02-26T13:25:00+00:00,1520.0,1406,63,8,Education,"statistics,data analysis,tutorial"
+vid0085,Build a Python report step by step #shorts,Python in under a minute #python #pandas,2024-03-07T15:00:00+00:00,43.0,7401,158,6,Education,"python,data analysis,tutorial"
+vid0086,How I use SQL at work #shorts,SQL in under a minute #sql #dataanalysis,2024-03-10T19:43:00+00:00,29.0,4103,67,0,Education,"sql,data analysis,tutorial"
+vid0087,Complete SQL course,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-03-14T07:00:00+00:00,1111.0,4578,154,7,Education,"sql,data analysis,tutorial"
+vid0088,Complete Python course,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-03-17T19:36:00+00:00,1892.0,1554,72,8,Education,"python,data analysis,tutorial"
+vid0089,SQL explained simply,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-03-20T10:04:00+00:00,755.0,2724,111,8,Education,"sql,data analysis,tutorial"
+vid0090,How I use Python at work,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-03-27T13:36:00+00:00,1828.0,5740,214,23,Education,"python,data analysis,tutorial"
+vid0091,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-03-30T17:08:00+00:00,1688.0,5783,307,10,Education,"sql,data analysis,tutorial"
+vid0092,Complete Statistics course,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-04-02T15:27:00+00:00,1186.0,2908,132,11,Education,"statistics,data analysis,tutorial"
+vid0093,5 Power BI projects for your portfolio,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-04-05T13:33:00+00:00,1723.0,4891,246,22,Science & Technology,"power bi,data analysis,tutorial"
+vid0094,Is Power BI still worth learning?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-04-07T18:11:00+00:00,1634.0,1207,57,3,Science & Technology,"power bi,data analysis,tutorial"
+vid0095,Is SQL still worth learning? #shorts,SQL in under a minute #sql #dataanalysis,2024-04-14T17:37:00+00:00,52.0,8406,128,6,Education,"sql,data analysis,tutorial"
+vid0096,5 Statistics mistakes beginners make #shorts [2024],Statistics in under a minute #statistics,2024-04-17T10:47:00+00:00,44.0,6798,67,0,Education,"statistics,data analysis,tutorial"
+vid0097,Excel explained simply,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-04-24T13:33:00+00:00,636.0,2841,138,6,Education,"excel,data analysis,tutorial"
+vid0098,Build a Excel report step by step,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-04-27T13:21:00+00:00,1838.0,4357,193,19,Education,"excel,data analysis,tutorial"
+vid0099,Power BI vs Excel: which one should you learn?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-04-30T13:41:00+00:00,996.0,2754,129,13,Science & Technology,"power bi,data analysis,tutorial"
+vid0100,Learn Excel in 10 minutes #shorts,Excel in under a minute #excel,2024-05-02T18:11:00+00:00,49.0,7458,107,2,Education,"excel,data analysis,tutorial"
+vid0101,Python vs Excel: which one should you learn?,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-05-05T17:12:00+00:00,1559.0,1154,51,6,Education,"python,data analysis,tutorial"
+vid0102,Statistics explained simply,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-05-15T18:01:00+00:00,1861.0,1865,91,5,Education,"statistics,data analysis,tutorial"
+vid0103,Power BI vs Excel: which one should you learn?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-05-20T18:20:00+00:00,1848.0,1738,65,6,Science & Technology,"power bi,data analysis,tutorial"
+vid0104,Is Interview still worth learning?,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-05-30T13:14:00+00:00,836.0,4471,240,15,People & Blogs,"interview,data analysis,tutorial"
+vid0105,5 Statistics tricks every analyst should know #shorts,Statistics in under a minute #statistics,2024-06-02T18:14:00+00:00,25.0,7938,116,0,Education,"statistics,data analysis,tutorial"
+vid0106,Complete SQL course,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-06-05T19:37:00+00:00,468.0,3220,146,13,Education,"sql,data analysis,tutorial"
+vid0107,Learn SQL in 3 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-06-08T16:25:00+00:00,820.0,7197,376,42,Education,"sql,data analysis,tutorial"
+vid0108,5 Excel mistakes beginners make,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-06-13T07:22:00+00:00,1408.0,2446,90,7,Education,"excel,data analysis,tutorial"
+vid0109,How I use Python at work,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-06-23T18:16:00+00:00,584.0,3792,162,16,Education,"python,data analysis,tutorial"
+vid0110,SQL tutorial for beginners #shorts,SQL in under a minute #sql #dataanalysis,2024-06-26T07:20:00+00:00,45.0,17110,248,0,Education,"sql,data analysis,tutorial"
+vid0111,5 Power BI projects for your portfolio,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-06-29T13:23:00+00:00,870.0,3728,206,4,Science & Technology,"power bi,data analysis,tutorial"
+vid0112,Build a SQL report step by step #shorts [2024],SQL in under a minute #sql #dataanalysis,2024-07-06T10:07:00+00:00,26.0,12879,280,14,Education,"sql,data analysis,tutorial"
+vid0113,10 Excel tricks every analyst should know,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-07-09T18:27:00+00:00,659.0,3169,137,6,Education,"excel,data analysis,tutorial"
+vid0114,Power BI explained simply [2024],"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-07-11T07:55:00+00:00,1298.0,1364,53,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0115,3 Power BI projects for your portfolio,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-07-13T16:31:00+00:00,1357.0,52060,2243,231,Science & Technology,"power bi,data analysis,tutorial"
+vid0116,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-07-18T07:28:00+00:00,890.0,7077,279,40,Education,"sql,data analysis,tutorial"
+vid0117,SQL explained simply #shorts [2024],SQL in under a minute #sql #dataanalysis,2024-07-21T18:10:00+00:00,27.0,8495,252,9,Education,"sql,data analysis,tutorial"
+vid0118,Excel tutorial for beginners #shorts [2024],Excel in under a minute #excel,2024-07-24T10:55:00+00:00,21.0,2317,55,1,Education,"excel,data analysis,tutorial"
+vid0119,Interview explained simply,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-07-26T13:02:00+00:00,1090.0,5605,233,14,People & Blogs,"interview,data analysis,tutorial"
+vid0120,Build a Power BI report step by step,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-08-05T16:22:00+00:00,1093.0,4398,238,24,Science & Technology,"power bi,data analysis,tutorial"
+vid0121,Power BI explained simply,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-08-07T19:25:00+00:00,1611.0,2520,128,14,Science & Technology,"power bi,data analysis,tutorial"
+vid0122,How I use Power BI at work,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-08-17T15:19:00+00:00,1190.0,2927,133,14,Science & Technology,"power bi,data analysis,tutorial"
+vid0123,Learn Power BI in 10 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-08-19T16:06:00+00:00,1403.0,9870,421,43,Science & Technology,"power bi,data analysis,tutorial"
+vid0124,Is SQL still worth learning? #shorts,SQL in under a minute #sql #dataanalysis,2024-08-29T07:20:00+00:00,48.0,3418,71,2,Education,"sql,data analysis,tutorial"
+vid0125,10 Python projects for your portfolio,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-09-02T10:33:00+00:00,1038.0,1967,98,4,Education,"python,data analysis,tutorial"
+vid0126,Build a Statistics report step by step #shorts,Statistics in under a minute #statistics,2024-09-09T10:52:00+00:00,35.0,6701,13,0,Education,"statistics,data analysis,tutorial"
+vid0127,Power BI tutorial for beginners,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-09-16T18:07:00+00:00,467.0,4606,201,20,Science & Technology,"power bi,data analysis,tutorial"
+vid0128,Learn Power BI in 7 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-09-19T16:08:00+00:00,422.0,9118,323,35,Science & Technology,"power bi,data analysis,tutorial"
+vid0129,Complete Python course #shorts,Python in under a minute #python #pandas,2024-09-24T18:24:00+00:00,58.0,13283,428,7,Education,"python,data analysis,tutorial"
+vid0130,Power BI explained simply #shorts,Power BI in under a minute #powerbi #dashboard,2024-09-27T19:39:00+00:00,21.0,5123,78,2,Science & Technology,"power bi,data analysis,tutorial"
+vid0131,3 Interview projects for your portfolio #shorts,Interview in under a minute #datajobs #interview,2024-09-30T16:50:00+00:00,22.0,19199,263,36,People & Blogs,"interview,data analysis,tutorial"
+vid0132,Learn Statistics in 5 minutes #shorts,Statistics in under a minute #statistics,2024-10-10T10:40:00+00:00,53.0,12652,265,16,Education,"statistics,data analysis,tutorial"
+vid0133,Build a SQL report step by step,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-10-13T18:12:00+00:00,1876.0,8458,364,32,Education,"sql,data analysis,tutorial"
+vid0134,7 Python mistakes beginners make #shorts,Python in under a minute #python #pandas,2024-10-16T19:46:00+00:00,52.0,9356,44,28,Education,"python,data analysis,tutorial"
+vid0135,Build a SQL report step by step,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-10-21T07:58:00+00:00,914.0,3299,162,14,Education,"sql,data analysis,tutorial"
+vid0136,Learn Power BI in 10 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-10-24T18:37:00+00:00,1840.0,11122,649,57,Science & Technology,"power bi,data analysis,tutorial"
+vid0137,Build a Python report step by step,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-10-29T13:11:00+00:00,1378.0,2546,128,12,Education,"python,data analysis,tutorial"
+vid0138,7 Statistics tricks every analyst should know #shorts,Statistics in under a minute #statistics,2024-11-08T16:29:00+00:00,56.0,3165,71,0,Education,"statistics,data analysis,tutorial"
+vid0139,Learn SQL in 7 minutes [2024],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2024-11-12T19:01:00+00:00,1091.0,6114,263,28,Education,"sql,data analysis,tutorial"
+vid0140,Is Interview still worth learning?,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-11-19T16:18:00+00:00,902.0,6854,278,20,People & Blogs,"interview,data analysis,tutorial"
+vid0141,How I use Interview at work,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-11-24T13:35:00+00:00,1522.0,5356,240,6,People & Blogs,"interview,data analysis,tutorial"
+vid0142,Build a Python report step by step #shorts,Python in under a minute #python #pandas,2024-11-27T10:23:00+00:00,31.0,10145,182,17,Education,"python,data analysis,tutorial"
+vid0143,5 Python tricks every analyst should know,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-12-04T10:16:00+00:00,1463.0,3320,127,14,Education,"python,data analysis,tutorial"
+vid0144,Excel explained simply,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2024-12-08T15:49:00+00:00,643.0,3300,106,13,Education,"excel,data analysis,tutorial"
+vid0145,5 Python tricks every analyst should know #shorts,Python in under a minute #python #pandas,2024-12-11T15:54:00+00:00,29.0,17431,416,7,Education,"python,data analysis,tutorial"
+vid0146,Build a Statistics report step by step,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2024-12-13T17:21:00+00:00,1079.0,49447,2408,230,Education,"statistics,data analysis,tutorial"
+vid0147,Learn Power BI in 7 minutes,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2024-12-17T18:13:00+00:00,1562.0,12487,624,53,Science & Technology,"power bi,data analysis,tutorial"
+vid0148,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2024-12-27T13:20:00+00:00,696.0,1859,77,6,Education,"python,data analysis,tutorial"
+vid0149,Learn Interview in 3 minutes,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2024-12-30T13:55:00+00:00,1784.0,8437,321,24,People & Blogs,"interview,data analysis,tutorial"
+vid0150,Complete Statistics course #shorts,Statistics in under a minute #statistics,2025-01-09T13:46:00+00:00,50.0,7242,52,0,Education,"statistics,data analysis,tutorial"
+vid0151,3 Power BI tricks every analyst should know,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-01-14T18:12:00+00:00,1557.0,6675,206,34,Science & Technology,"power bi,data analysis,tutorial"
+vid0152,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-01-16T17:51:00+00:00,569.0,6136,284,36,Education,"sql,data analysis,tutorial"
+vid0153,5 Excel mistakes beginners make,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2025-01-26T10:24:00+00:00,1083.0,5333,233,18,Education,"excel,data analysis,tutorial"
+vid0154,3 Python mistakes beginners make #shorts,Python in under a minute #python #pandas,2025-01-31T13:56:00+00:00,35.0,14762,287,12,Education,"python,data analysis,tutorial"
+vid0155,Is Interview still worth learning? #shorts,Interview in under a minute #datajobs #interview,2025-02-07T13:51:00+00:00,40.0,16330,179,15,People & Blogs,"interview,data analysis,tutorial"
+vid0156,SQL tutorial for beginners,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-02-09T18:43:00+00:00,652.0,3247,99,15,Education,"sql,data analysis,tutorial"
+vid0157,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-02-13T17:34:00+00:00,1859.0,8838,377,32,Education,"python,data analysis,tutorial"
+vid0158,SQL tutorial for beginners,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-02-23T19:43:00+00:00,971.0,4377,228,13,Education,"sql,data analysis,tutorial"
+vid0159,Learn Python in 10 minutes,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-02-26T19:28:00+00:00,1738.0,6633,234,34,Education,"python,data analysis,tutorial"
+vid0160,Learn Interview in 10 minutes #shorts,Interview in under a minute #datajobs #interview,2025-03-01T15:42:00+00:00,38.0,34124,596,21,People & Blogs,"interview,data analysis,tutorial"
+vid0161,Statistics explained simply #shorts,Statistics in under a minute #statistics,2025-03-03T17:15:00+00:00,48.0,4683,61,17,Education,"statistics,data analysis,tutorial"
+vid0162,Python explained simply #shorts,Python in under a minute #python #pandas,2025-03-13T17:42:00+00:00,56.0,28024,492,56,Education,"python,data analysis,tutorial"
+vid0163,7 Statistics projects for your portfolio [2025],"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-03-17T19:10:00+00:00,1768.0,2977,144,7,Education,"statistics,data analysis,tutorial"
+vid0164,SQL tutorial for beginners #shorts [2025],SQL in under a minute #sql #dataanalysis,2025-03-19T10:31:00+00:00,52.0,9055,146,6,Education,"sql,data analysis,tutorial"
+vid0165,Is Power BI still worth learning?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-03-22T15:04:00+00:00,624.0,2560,109,14,Science & Technology,"power bi,data analysis,tutorial"
+vid0166,Python vs Excel: which one should you learn? [2025],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-03-29T17:12:00+00:00,839.0,5651,233,18,Education,"python,data analysis,tutorial"
+vid0167,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-04-08T16:55:00+00:00,570.0,3489,143,9,Education,"python,data analysis,tutorial"
+vid0168,5 Python mistakes beginners make #shorts,Python in under a minute #python #pandas,2025-04-15T13:26:00+00:00,52.0,12996,106,37,Education,"python,data analysis,tutorial"
+vid0169,Build a Excel report step by step,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2025-04-22T17:31:00+00:00,547.0,4758,186,22,Education,"excel,data analysis,tutorial"
+vid0170,Is Power BI still worth learning?,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-04-24T10:10:00+00:00,1275.0,3520,119,12,Science & Technology,"power bi,data analysis,tutorial"
+vid0171,Build a Power BI report step by step #shorts,Power BI in under a minute #powerbi #dashboard,2025-04-26T13:10:00+00:00,35.0,7187,32,9,Science & Technology,"power bi,data analysis,tutorial"
+vid0172,How I use Power BI at work,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-05-01T13:59:00+00:00,905.0,4248,208,21,Science & Technology,"power bi,data analysis,tutorial"
+vid0173,How I use Power BI at work,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-05-04T16:55:00+00:00,1402.0,6048,328,17,Science & Technology,"power bi,data analysis,tutorial"
+vid0174,5 Statistics tricks every analyst should know,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-05-11T16:10:00+00:00,1148.0,5609,302,16,Education,"statistics,data analysis,tutorial"
+vid0175,How I use SQL at work #shorts,SQL in under a minute #sql #dataanalysis,2025-05-14T13:06:00+00:00,49.0,66600,809,71,Education,"sql,data analysis,tutorial"
+vid0176,Complete SQL course #shorts [2025],SQL in under a minute #sql #dataanalysis,2025-05-24T18:06:00+00:00,26.0,8832,83,22,Education,"sql,data analysis,tutorial"
+vid0177,7 Statistics projects for your portfolio #shorts,Statistics in under a minute #statistics,2025-05-28T10:54:00+00:00,54.0,7689,67,0,Education,"statistics,data analysis,tutorial"
+vid0178,Power BI vs Excel #shorts,Power BI in under a minute #powerbi #dashboard,2025-05-31T07:21:00+00:00,24.0,72389,1274,0,Science & Technology,"power bi,data analysis,tutorial"
+vid0179,Interview tutorial for beginners,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2025-06-03T16:06:00+00:00,1443.0,8040,286,36,People & Blogs,"interview,data analysis,tutorial"
+vid0180,SQL explained simply,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-06-06T07:12:00+00:00,833.0,40458,1706,182,Education,"sql,data analysis,tutorial"
+vid0181,10 Statistics tricks every analyst should know,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-06-16T16:28:00+00:00,1010.0,7985,289,21,Education,"statistics,data analysis,tutorial"
+vid0182,Interview vs Excel: which one should you learn?,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2025-06-21T19:07:00+00:00,1503.0,7056,244,24,People & Blogs,"interview,data analysis,tutorial"
+vid0183,Build a Excel report step by step #shorts,Excel in under a minute #excel,2025-06-26T18:47:00+00:00,29.0,8444,139,0,Education,"excel,data analysis,tutorial"
+vid0184,Build a SQL report step by step #shorts,SQL in under a minute #sql #dataanalysis,2025-07-01T07:24:00+00:00,38.0,14056,75,0,Education,"sql,data analysis,tutorial"
+vid0185,Interview explained simply,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2025-07-08T10:21:00+00:00,1740.0,5480,238,17,People & Blogs,"interview,data analysis,tutorial"
+vid0186,Python tutorial for beginners #shorts,Python in under a minute #python #pandas,2025-07-10T16:16:00+00:00,30.0,15167,120,26,Education,"python,data analysis,tutorial"
+vid0187,SQL tutorial for beginners #shorts,SQL in under a minute #sql #dataanalysis,2025-07-17T18:00:00+00:00,34.0,16377,233,17,Education,"sql,data analysis,tutorial"
+vid0188,How I use Power BI at work #shorts,Power BI in under a minute #powerbi #dashboard,2025-07-24T07:58:00+00:00,43.0,10605,189,7,Science & Technology,"power bi,data analysis,tutorial"
+vid0189,Build a Statistics report step by step #shorts,Statistics in under a minute #statistics,2025-07-27T10:47:00+00:00,33.0,106588,2465,165,Education,"statistics,data analysis,tutorial"
+vid0190,3 Statistics mistakes beginners make,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-07-29T13:03:00+00:00,1590.0,3624,173,14,Education,"statistics,data analysis,tutorial"
+vid0191,Statistics vs Excel #shorts,Statistics in under a minute #statistics,2025-08-02T13:51:00+00:00,36.0,7369,175,1,Education,"statistics,data analysis,tutorial"
+vid0192,Learn Python in 3 minutes #shorts,Python in under a minute #python #pandas,2025-08-09T10:30:00+00:00,46.0,17280,344,53,Education,"python,data analysis,tutorial"
+vid0193,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-08-13T18:25:00+00:00,894.0,7519,390,55,Education,"python,data analysis,tutorial"
+vid0194,SQL vs Excel: which one should you learn?,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-08-18T17:24:00+00:00,1473.0,3080,143,13,Education,"sql,data analysis,tutorial"
+vid0195,Learn SQL in 3 minutes,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-08-25T07:55:00+00:00,1833.0,3605,163,8,Education,"sql,data analysis,tutorial"
+vid0196,5 Python mistakes beginners make [2025],"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-08-27T07:13:00+00:00,675.0,6848,340,26,Education,"python,data analysis,tutorial"
+vid0197,Python explained simply,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-09-03T18:10:00+00:00,1037.0,5798,291,17,Education,"python,data analysis,tutorial"
+vid0198,5 Statistics tricks every analyst should know [2025],"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-09-07T17:39:00+00:00,1513.0,9785,393,41,Education,"statistics,data analysis,tutorial"
+vid0199,Python explained simply #shorts,Python in under a minute #python #pandas,2025-09-14T15:15:00+00:00,21.0,14308,295,20,Education,"python,data analysis,tutorial"
+vid0200,7 Power BI mistakes beginners make,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-09-24T15:36:00+00:00,1242.0,8953,408,60,Science & Technology,"power bi,data analysis,tutorial"
+vid0201,10 Statistics projects for your portfolio,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-09-26T18:31:00+00:00,833.0,5358,328,23,Education,"statistics,data analysis,tutorial"
+vid0202,Complete Excel course #shorts [2025],Excel in under a minute #excel,2025-10-01T16:48:00+00:00,31.0,15069,143,16,Education,"excel,data analysis,tutorial"
+vid0203,How I use SQL at work #shorts,SQL in under a minute #sql #dataanalysis,2025-10-04T10:43:00+00:00,47.0,22313,438,51,Education,"sql,data analysis,tutorial"
+vid0204,How I use SQL at work,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-10-06T15:18:00+00:00,1510.0,4193,189,19,Education,"sql,data analysis,tutorial"
+vid0205,SQL tutorial for beginners #shorts,SQL in under a minute #sql #dataanalysis,2025-10-09T10:20:00+00:00,51.0,7431,113,1,Education,"sql,data analysis,tutorial"
+vid0206,3 Python projects for your portfolio,"In this video: Python. Free resources in the pinned comment.
+
+#python #pandas",2025-10-19T13:39:00+00:00,962.0,2942,132,11,Education,"python,data analysis,tutorial"
+vid0207,5 Power BI mistakes beginners make,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-10-22T16:35:00+00:00,551.0,8578,363,42,Science & Technology,"power bi,data analysis,tutorial"
+vid0208,7 Statistics mistakes beginners make [2025],"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-11-01T17:01:00+00:00,1151.0,3902,177,12,Education,"statistics,data analysis,tutorial"
+vid0209,3 Interview projects for your portfolio,"In this video: Interview. Free resources in the pinned comment.
+
+#datajobs #interview",2025-11-05T18:33:00+00:00,1530.0,13667,509,80,People & Blogs,"interview,data analysis,tutorial"
+vid0210,Is SQL still worth learning? #shorts,SQL in under a minute #sql #dataanalysis,2025-11-10T13:45:00+00:00,27.0,7896,170,10,Education,"sql,data analysis,tutorial"
+vid0211,3 SQL projects for your portfolio,"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-11-20T19:18:00+00:00,1540.0,8657,443,22,Education,"sql,data analysis,tutorial"
+vid0212,Power BI explained simply,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-11-27T07:23:00+00:00,960.0,2622,130,12,Science & Technology,"power bi,data analysis,tutorial"
+vid0213,10 Power BI projects for your portfolio,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-11-29T10:04:00+00:00,817.0,1054,59,3,Science & Technology,"power bi,data analysis,tutorial"
+vid0214,10 Power BI mistakes beginners make [2025],"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-12-02T15:05:00+00:00,1436.0,6017,305,12,Science & Technology,"power bi,data analysis,tutorial"
+vid0215,3 SQL tricks every analyst should know [2025],"In this video: SQL. Free resources in the pinned comment.
+
+#sql #dataanalysis",2025-12-05T18:43:00+00:00,1463.0,25735,1020,17,Education,"sql,data analysis,tutorial"
+vid0216,Build a Power BI report step by step,"In this video: Power BI. Free resources in the pinned comment.
+
+#powerbi #dashboard",2025-12-12T19:29:00+00:00,985.0,1446,76,5,Science & Technology,"power bi,data analysis,tutorial"
+vid0217,5 Excel projects for your portfolio,"In this video: Excel. Free resources in the pinned comment.
+
+#excel",2025-12-15T16:15:00+00:00,1081.0,1820,82,2,Education,"excel,data analysis,tutorial"
+vid0218,5 Statistics tricks every analyst should know,"In this video: Statistics. Free resources in the pinned comment.
+
+#statistics",2025-12-17T13:41:00+00:00,1041.0,358,16,2,Education,"statistics,data analysis,tutorial"
